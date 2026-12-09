@@ -5,12 +5,10 @@
 .hero h1{font-size:clamp(56px,6.35vw,100px)}
 .atlas-chart{position:relative;margin:0;width:100%;isolation:isolate}
 .atlas-chart svg{display:block;width:100%;height:auto}
-.chart-app,.chart-hestia,.atlas-seal{position:absolute;transform:translate(-50%,-50%)}
-.chart-app{width:9%;border-radius:24%}
-.chart-app.lyra{left:28%;top:32%}
-.chart-app.chronos{left:51%;top:19%}
-.chart-app.hermes{left:74%;top:31%}
-.chart-hestia{left:51%;top:44%;display:flex;align-items:center;gap:.45em;padding:3px 9px 3px 3px;background:#1b1d2a;border:1px solid #aa8b64;border-radius:20px;white-space:nowrap;font-size:clamp(11px,1vw,15px)}
-.chart-hestia img{width:1.9em;border-radius:50%}
-.atlas-seal{left:51%;top:96%;width:5%}
+.atlas-chart text{text-anchor:middle;fill:#f4efe7;font:17px "Segoe UI",sans-serif;paint-order:stroke;stroke:#1b1d2a;stroke-width:4px;stroke-linejoin:round}
+.atlas-chart .spokes{stroke:#d9af74;stroke-width:1.4;opacity:.72}
+.atlas-chart .integrations{fill:none;stroke:#70d7cf;stroke-width:2;stroke-dasharray:5 3}
+.atlas-chart figcaption{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 20px;color:var(--muted);font-size:12px}
+.atlas-chart figcaption span::before{content:"";display:inline-block;width:20px;border-top:1px solid #d9af74;vertical-align:middle;margin-right:6px}
+.atlas-chart figcaption span+span::before{border-top:2px dashed #70d7cf}
 @media(max-width:760px){.hero{grid-template-columns:1fr;gap:14px;padding-block:42px 25px}.hero h1{font-size:clamp(53px,10vw,76px)}.atlas-chart{width:min(100%,400px);justify-self:center}}
