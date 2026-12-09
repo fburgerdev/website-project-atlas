@@ -49,7 +49,7 @@ const nodes = document.querySelector("#nodes");
 for (const [name, copy] of Object.entries(apps)) {
   const button = document.createElement("button");
   const icon = document.createElement("img");
-  icon.src = "/icons/" + name.toLowerCase() + ".svg";
+  icon.src = "./icons/" + name.toLowerCase() + ".svg";
   icon.alt = "";
   button.append(icon, name);
   button.onclick = () => {
@@ -60,11 +60,12 @@ for (const [name, copy] of Object.entries(apps)) {
     body.textContent = copy;
     document.querySelector("#detail").replaceChildren(title,body);
   };
+  button.id = "app-" + name.toLowerCase();
   nodes.append(button);
 }
 nodes.firstElementChild.click();
 const form = document.querySelector("form");
-form.onsubmit = async event => {
+if (form) form.onsubmit = async event => {
   event.preventDefault();
   const submit = form.querySelector("button");
   const notice = document.querySelector("#notice");
