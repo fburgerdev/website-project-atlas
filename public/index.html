@@ -1,7 +1,51 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141622"><meta name="description" content="Explore Project Atlas, a personal AI workspace built around your decisions. Try Hestia and follow the build."><title>Project Atlas — A personal AI workspace</title><link rel="icon" href="/icons/atlas.svg"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
 <body><header><a class="brand" href="#top"><img src="/icons/atlas.svg" alt="">Project Atlas</a><nav aria-label="Main"><a href="#hestia">Try Hestia</a><a href="#apps">The apps</a><a class="outline" href="#updates">Get updates ↗</a></nav></header>
-<main id="top"><section class="hero"><div class="sky" aria-hidden="true"><canvas id="stars"></canvas><div class="planet"></div><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><span class="skylabel">α &nbsp; / &nbsp; ATLAS</span></div><div class="hero-copy"><p class="kicker"><i></i> PERSONAL AI WORKSPACE</p><h1>Your work,<br>in <em>orbit.</em></h1><p class="lede">Let AI work across your projects. Step in when a decision needs you. Atlas brings it all into one personal workspace.</p><div class="actions"><a class="gold" href="#hestia">Try the demo <b>↓</b></a><a href="#apps">Explore the apps ↗</a></div></div></section>
+<main id="top"><section class="hero">
+<div class="sky" aria-hidden="true"><canvas id="stars"></canvas></div>
+<div class="hero-copy"><p class="kicker"><i></i> PERSONAL AI WORKSPACE</p>
+<h1>A universe of software,<br><em>built around you.</em></h1>
+<p class="lede">Your inbox, calendar, and AI agents work together. When one needs a decision, it comes to you.</p>
+<div class="actions"><a class="gold" href="#hestia">Try the demo ↓</a><a href="#apps">Explore the apps ↗</a></div></div>
+<figure class="atlas-chart">
+<svg viewBox="0 0 480 475" role="img" aria-labelledby="chart-title">
+<title id="chart-title">Atlas kneels beneath the celestial vault, holding the constellations aloft.</title>
+<defs>
+ <radialGradient id="vault"><stop stop-color="#424153" stop-opacity=".85"/><stop offset="1" stop-color="#202130" stop-opacity=".3"/></radialGradient>
+ <linearGradient id="bronze" x1="0" x2=".8" y2="1"><stop stop-color="#f2d5a5"/><stop offset=".45" stop-color="#be9677"/><stop offset="1" stop-color="#655761"/></linearGradient>
+ <pattern id="engrave" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V5" stroke="#262435" opacity=".4" stroke-width="1.5"/></pattern>
+ <clipPath id="vault-edge"><path d="M33 223 A210 210 0 0 1 447 223 Q240 290 33 223Z"/></clipPath>
+</defs>
+<g clip-path="url(#vault-edge)">
+ <rect width="480" height="270" fill="url(#vault)"/>
+ <g stroke="#c9cde0" opacity=".24" stroke-width=".8" fill="none">
+ <ellipse cx="240" cy="248" rx="157" ry="223"/><ellipse cx="240" cy="248" rx="74" ry="223"/>
+ <path d="M0 107Q240 191 480 107M0 162Q240 252 480 162M0 62Q240 128 480 62M78 29L399 256M393 25L75 255"/>
+ </g>
+</g>
+<g fill="none" stroke="#d7b684"><path d="M33 223 A210 210 0 0 1 447 223 Q240 290 33 223Z"/><path d="M26 220 A217 217 0 0 1 454 220" opacity=".55" stroke-dasharray="1 5"/><path d="M34 227 Q240 295 446 227" opacity=".58"/></g>
+<g fill="#e1cfb1"><circle cx="181" cy="81" r="2"/><circle cx="258" cy="52" r="2.5"/><circle cx="365" cy="190" r="2"/><circle cx="92" cy="162" r="1.8"/></g>
+<!-- The hands meet the lower rim. The far knee rests on the plinth. -->
+<g fill="url(#bronze)" stroke="#433945" stroke-width="1.6" stroke-linejoin="round">
+ <path d="M246 299 Q260 286 279 287 L306 275 324 254 326 244 330 242 331 250 338 244 346 243 343 248 334 254 Q325 276 313 287 Q290 300 266 311Z"/>
+ <path d="M246 341 Q266 345 277 361 L303 395 Q310 402 324 404 L351 405 Q362 404 369 395 L379 393 375 410 Q373 416 360 417 L305 418 Q296 417 290 411 L253 385 227 365Z"/>
+ <path d="M243 285 Q232 290 225 300 Q213 298 202 286 L181 271 169 257 167 250 158 246 149 245 151 249 158 252 149 249 147 252 157 258 166 262 179 283 Q195 306 212 316 Q214 332 207 347 L226 367 257 356 Q244 338 254 323 Q265 309 261 301 L252 295Z"/>
+ <path d="M208 346 Q196 344 184 351 L153 371 Q147 378 151 392 L155 410 146 417 130 421 Q125 426 140 427 L170 426 Q176 425 173 415 L173 388 204 378 Q227 380 243 361Z"/>
+ <path d="M222 284 Q216 276 219 267 Q222 257 233 256 Q248 255 253 267 L252 275 257 282 252 283 251 291 243 295 235 291 231 299 219 295Z"/>
+ <path fill="#55454c" d="M220 280Q211 272 217 262Q215 256 223 254Q227 247 235 252Q246 248 250 258Q257 261 252 269L243 265 237 269 233 266 230 278 225 275 224 284Z"/>
+ <path fill="#63505a" d="M241 282L246 285 252 283 253 292 245 301 237 294 233 281Z"/>
+ <path fill="#a898a1" d="M208 342Q230 352 251 345L266 368 250 366 259 383 241 377 235 387 221 369 201 377 205 361 195 363Z"/>
+</g>
+<g fill="none" stroke="#554653" stroke-width="1.5" stroke-linecap="round">
+ <path d="M170 261Q179 275 194 283M185 284Q203 292 208 304M216 307Q227 300 237 304M220 315Q232 317 244 307M221 321Q225 333 219 340M238 319Q233 331 238 340M276 293Q294 290 306 281M313 274L326 257M183 364Q199 353 209 357M159 381Q170 379 180 374M159 389L164 408M267 364Q281 388 297 399M310 409Q334 414 349 410M208 351Q226 362 250 349M215 354L205 370M229 358L238 380M239 355L254 374M246 272L251 273"/>
+ <path d="M139 432H380M156 436H358" stroke="#c3a78a" opacity=".6"/>
+</g>
+<path d="M193 291Q204 305 219 311L221 321Q205 314 193 301ZM248 322Q240 336 252 347L239 347 236 342ZM257 376L299 410 313 415 304 415ZM151 378L157 408 163 414 159 386Z" fill="url(#engrave)"/>
+</svg>
+<img class="chart-app lyra" src="/icons/lyra.svg" alt="Lyra"><img class="chart-app chronos" src="/icons/chronos.svg" alt="Chronos"><img class="chart-app hermes" src="/icons/hermes.svg" alt="Hermes">
+<a class="chart-hestia" href="#hestia"><img src="/icons/hestia.svg" alt="">Try Hestia ↘</a>
+<img class="atlas-seal" src="/icons/atlas.svg" alt="Atlas">
+</figure></section>
 <section id="hestia" class="demo"><div><p class="kicker">HESTIA &nbsp; / &nbsp; INTERACTIVE DEMO</p><h2>One decision<br>at a time.</h2><p>Three agents are working in parallel. Give one a direction and move straight to the next.</p></div><article class="console"><div class="bar"><span><img src="/icons/hestia.svg" alt=""> Hestia inbox</span><small>SIMULATION</small></div><div class="card" id="thread" aria-live="polite"></div></article></section>
 <section id="apps"><p class="kicker">THE ATLAS FAMILY</p><h2>A constellation of apps.</h2><p>Select an app to see its place in Atlas.</p><div class="map"><div id="nodes" aria-label="Atlas apps"></div><article id="detail" aria-live="polite"></article></div></section>
 <section id="updates"><div><p class="kicker">FOLLOW THE BUILD</p><h2>Watch Atlas take shape.</h2><p>I’m Florian. I’m building Atlas around my own daily work. Leave your email for updates as the project grows.</p></div><form><label for="email">Email address</label><div class="formrow"><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"><button class="gold">Get Atlas updates ↗</button></div><p id="notice" role="status"></p></form></section></main>
