@@ -34,6 +34,10 @@ function showThread(index, previous = "") {
 showThread(0);
 const apps = {
   Atlas:"The control centre. Connect your services once and manage the devices and apps that use them.",
+  Agora:"A planned space for people and teams.",
+  Athena:"Your planning dashboard. Athena brings together projects, incoming messages and decisions.",
+  Deadalus:"A planned workspace for improving artifacts.",
+  Mnemo:"The searchable memory of your workspace. Find a note or see where a project left off.",
   Hestia:"Your inbox for AI work. Move between decisions while agents keep working across projects.",
   Hermes:"Your communication layer. Hermes sorts incoming mail and surfaces messages that need an answer.",
   Chronos:"A project-aware calendar, being built as the shared home for time across Atlas.",

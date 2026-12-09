@@ -11,7 +11,7 @@ const db = new DatabaseSync(path.join(data, 'updates.sqlite'));
 db.exec("CREATE TABLE IF NOT EXISTS subscribers (email TEXT PRIMARY KEY, joined TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)");
 const signup = db.prepare("INSERT INTO subscribers(email) VALUES (?) ON CONFLICT(email) DO NOTHING");
 const assets = new Map([['/','text/html'],['/style.css','text/css'],['/app.js','text/javascript']]);
-for (const name of ['atlas','hestia','hermes','chronos','lyra','odysseus','dio']) assets.set('/icons/'+name+'.svg','image/svg+xml');
+for (const name of ['atlas','hestia','hermes','chronos','lyra','odysseus','dio','agora','athena','deadalus','mnemo']) assets.set('/icons/'+name+'.svg','image/svg+xml');
 
 http.createServer(async (req,res) => {
   function finish(code, body='', type='text/plain') {
