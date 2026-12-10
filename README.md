@@ -7,4 +7,4 @@ For hosting, set `HOST` and `PORT` to the listener required by the host. Mount a
 
 ## GitHub Pages
 
-Select GitHub Actions as the Pages source. The workflow publishes `dist/` after changes reach `main`. To preview that version locally, run `node build-pages.mjs` and serve `dist/` with a static server. Set the repository variable `ATLAS_SIGNUP_URL` to an HTTPS mailing-list signup page when available. The static site otherwise links to Florian’s GitHub profile. The Node version retains the SQLite signup form.
+Pages serves the checked-in `index.html` on `main` from `/ (root)`. Styles, scripts and icons live in `public/`. The public call to action links to Florian’s GitHub profile. Run `node build-pages.mjs` to regenerate the root page after changing the template or setting an HTTPS `ATLAS_SIGNUP_URL`. The Node version retains the SQLite signup form.

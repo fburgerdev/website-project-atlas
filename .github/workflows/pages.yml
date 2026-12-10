@@ -1,4 +1,4 @@
-name: Publish Atlas website
+name: Check Atlas website
 on:
   push:
   workflow_dispatch:
@@ -17,24 +17,3 @@ jobs:
           node-version: 22
       - run: node --test
       - run: node build-pages.mjs
-  publish:
-    needs: check
-    if: github.ref == 'refs/heads/main'
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-      - run: node build-pages.mjs
-        env:
-          ATLAS_SIGNUP_URL: ${{ vars.ATLAS_SIGNUP_URL }}
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-      - uses: actions/deploy-pages@v4
-        id: deploy

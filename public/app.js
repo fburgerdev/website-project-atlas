@@ -1,3 +1,4 @@
+const atlasIconDirectory = new URL("icons/", document.currentScript.src);
 const threads = [
   ["Plan a workshop", "I found two rooms with enough seats. Which should I use for the draft invitation?", "The quiet studio", "The central hall"],
   ["Prepare a reading list", "The papers are grouped by topic. Who should I write the introduction for?", "First-time readers", "Specialists"],
@@ -49,7 +50,7 @@ const nodes = document.querySelector("#nodes");
 for (const [name, copy] of Object.entries(apps)) {
   const button = document.createElement("button");
   const icon = document.createElement("img");
-  icon.src = "./icons/" + name.toLowerCase() + ".svg";
+  icon.src = new URL(name.toLowerCase() + ".svg", atlasIconDirectory).href;
   icon.alt = "";
   button.append(icon, name);
   button.onclick = () => {

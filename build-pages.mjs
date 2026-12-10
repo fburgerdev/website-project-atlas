@@ -10,3 +10,4 @@ const page = (await readFile("dist/index.html","utf8"))
   .replace(/<form>[\s\S]*?<\/form>/,'<div><a class="gold" href="'+target.href.replaceAll("&","&amp;")+'">'+cta+' ↗</a></div>')
   .replace("Get updates ↗",signup ? "Get updates ↗" : "Follow the build ↗");
 await writeFile("dist/index.html",page);
+await writeFile("index.html", page.replaceAll('="./', '="./public/'));

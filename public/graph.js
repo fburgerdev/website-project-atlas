@@ -1,4 +1,5 @@
 (() => {
+  const iconDirectory = new URL("icons/", document.currentScript.src);
   const svg = document.querySelector("#constellation");
   const groups = [
     {name:"Knowledge & planning", color:"#bdabeb", apps:[["Mnemo",102,100],["Athena",211,102],["Chronos",157,191]]},
@@ -20,7 +21,7 @@
     const hub = name === "Atlas";
     const size = hub ? 66 : 36;
     const node = element("g",{class:"app-node",tabindex:0,role:"link","aria-label":name === "Hestia" ? "Try the Hestia demo" : "Explore " + name},stars);
-    element("image",{href:"./icons/"+name.toLowerCase()+".svg",x:-size/2,y:-size/2,width:size,height:size},node);
+    element("image",{href:new URL(name.toLowerCase()+".svg",iconDirectory).href,x:-size/2,y:-size/2,width:size,height:size},node);
     element("text",{y:size/2+17},node).textContent=name;
     const model = {name,x,y,homeX:x,homeY:y,vx:0,vy:0,node};
     nodes.push(model);
