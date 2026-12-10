@@ -1,38 +1,26 @@
 const atlasIconDirectory = new URL("icons/", document.currentScript.src);
-const threads = [
-  ["Plan a workshop", "I found two rooms with enough seats. Which should I use for the draft invitation?", "The quiet studio", "The central hall"],
-  ["Prepare a reading list", "The papers are grouped by topic. Who should I write the introduction for?", "First-time readers", "Specialists"],
-  ["Review the prototype", "The mobile review is ready. Which part should I investigate first?", "Navigation", "Readability"]
-];
 const thread = document.querySelector("#thread");
-function showThread(index, previous = "") {
-  thread.replaceChildren();
-  const status = document.createElement("span");
-  status.className = "count";
-  status.textContent = previous ? previous + " · agent resumed" : "3 active threads";
-  const title = document.createElement("h3");
-  const description = document.createElement("p");
-  const choices = document.createElement("div");
-  choices.className = "choices";
-  function button(label, next) {
-    const element = document.createElement("button");
-    element.textContent = label;
-    element.onclick = () => { next(); thread.querySelector("button").focus({preventScroll:true}); };
-    choices.append(element);
+const meetingNote = document.querySelector("#meeting-note");
+const saveNote = thread.querySelector('[data-next="debrief"]');
+meetingNote.addEventListener("input", () => {
+  saveNote.disabled = !meetingNote.value.trim();
+});
+thread.addEventListener("click", event => {
+  const button = event.target.closest("button[data-next]");
+  if (!button) return;
+  const next = button.dataset.next;
+  if (next === "return") {
+    document.querySelector("#room-answer").textContent =
+      "Your agent has added the " + button.textContent.toLowerCase() + ". Your meeting is still pinned.";
   }
-  if (index < threads.length) {
-    const [name, question, ...answers] = threads[index];
-    title.textContent = name;
-    description.textContent = question;
-    for (const answer of answers) button(answer, () => showThread(index + 1, answer));
-  } else {
-    title.textContent = "You’re all caught up.";
-    description.textContent = "All three agents have your direction and are back at work.";
-    button("Replay demo ↺", () => showThread(0));
+  if (next === "debrief") document.querySelector("#saved-note").textContent = meetingNote.value.trim();
+  if (next === "brief") {
+    meetingNote.value = meetingNote.defaultValue;
+    saveNote.disabled = false;
   }
-  thread.append(status, title, description, choices);
-}
-showThread(0);
+  for (const pane of thread.querySelectorAll("[data-scene]")) pane.hidden = pane.dataset.scene !== next;
+  thread.querySelector("[data-scene]:not([hidden]) h3").focus({preventScroll:true});
+});
 const apps = {
   Atlas:"The control centre. Connect your services once and manage the devices and apps that use them.",
   Agora:"A planned space for people and teams.",

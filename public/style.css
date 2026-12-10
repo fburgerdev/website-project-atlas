@@ -2,6 +2,13 @@
 @media(max-width:760px){header{height:64px}nav>a:not(.outline){display:none}.hero{padding-top:220px;padding-bottom:48px}.hero-copy{max-width:100%}.demo,#updates,.map{grid-template-columns:1fr;gap:25px}section:not(.hero){padding-block:50px}.map{padding:14px}#detail{border-left:0;border-top:1px solid var(--rule);padding:14px}.actions{gap:16px}.formrow{flex-wrap:wrap}.formrow input{flex-basis:185px}.brand{font-size:18px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .hero{display:grid;grid-template-columns:1.04fr 1fr;align-items:center;gap:3%;padding-block:clamp(35px,5vw,85px)}
 .hero-copy{max-width:none}
+.hero .console{min-width:0;box-shadow:0 20px 70px #08091355;border-top-color:#877358}
+.byline{font-size:14px;margin-top:16px}
+.console textarea{width:100%;resize:vertical;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:5px;padding:10px}
+.console blockquote{margin:14px 0;padding-left:14px;border-left:2px solid var(--gold);white-space:pre-wrap;overflow-wrap:anywhere}
+.console .choices{align-items:center}
+.console .choices button:first-child{background:var(--gold);color:var(--bg)}
+.console button:disabled{opacity:.55}
 .hero h1{font-size:clamp(56px,6.35vw,100px)}
 .atlas-chart{position:relative;margin:0;width:100%;isolation:isolate}
 .atlas-chart svg{display:block;width:100%;height:auto}

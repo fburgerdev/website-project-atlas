@@ -3,15 +3,23 @@
 <body><header><a class="brand" href="#top"><img src="./icons/atlas.svg" alt="">Project Atlas</a><nav aria-label="Main"><a href="#hestia">Try Hestia</a><a href="#apps">The apps</a><a class="outline" href="#updates">Get updates ↗</a></nav></header>
 <main id="top"><section class="hero">
 <div class="sky" aria-hidden="true"><canvas id="stars"></canvas></div>
-<div class="hero-copy"><p class="kicker"><i></i> PERSONAL AI WORKSPACE</p>
-<h1>A universe of software,<br><em>built around you.</em></h1>
-<p class="lede">Your inbox, calendar, and AI agents work together. When one needs a decision, it comes to you.</p>
-<div class="actions"><a class="gold" href="#hestia">Try the demo ↓</a><a href="#apps">Explore the apps ↗</a></div></div>
+<div class="hero-copy"><p class="kicker"><i></i> PROJECT ATLAS</p>
+<h1>What would you change about <em>your workspace?</em></h1>
+<p class="lede">I built an inbox that brings me the next thread when I’m done with this one. During meetings, I wanted to keep one thread close. So I added pins.</p><p class="byline">Florian · creator of Atlas</p></div>
+<article id="hestia" class="console" aria-label="Interactive Hestia event demo">
+<div class="bar"><span><img src="./icons/hestia.svg" alt=""> Hestia inbox</span><small>TRY THE DEMO</small></div>
+<div class="card" id="thread">
+<div data-scene="brief"><p class="count">09:55 · From your calendar</p><h3 tabindex="-1">Design review</h3><p>Your 10:00 meeting has its own thread. Last time, the team sketched two layouts. Today’s decision is which one to prototype.</p><div class="choices"><button data-next="queue">Pin this event ↗</button></div></div>
+<div data-scene="queue" hidden><p class="count">Next in your queue</p><h3 tabindex="-1">Workshop invitation</h3><p>The draft is ready. Which room should the invitation mention?</p><div class="choices"><button data-next="return">Quiet studio</button><button data-next="return">Central hall</button></div></div>
+<div data-scene="return" hidden><p class="count">10:00 · Meeting starts</p><h3 tabindex="-1">Invitation updated</h3><p id="room-answer"></p><div class="choices"><button data-next="notes">Open pinned design review ↗</button></div></div>
+<div data-scene="notes" hidden><p class="count">Design review · Pinned</p><h3 tabindex="-1">Meeting notes</h3><label for="meeting-note">Which layout did the team choose?</label><textarea id="meeting-note" maxlength="1200" rows="2">Prototype the compact layout first.</textarea><div class="choices"><button data-next="debrief">Save note &amp; finish meeting</button></div></div>
+<div data-scene="debrief" hidden><p class="count">10:30 · Design review</p><h3 tabindex="-1">Meeting debrief</h3><p>The team met to choose a layout. Your decision is here in the same thread.</p><blockquote id="saved-note"></blockquote><div class="choices"><button data-next="brief">Replay demo ↺</button><a href="#family">Explore Atlas ↓</a></div></div>
+</div></article></section>
+<section id="family" class="demo"><div><p class="kicker">THE ATLAS WORKSPACE</p><h2>A universe of apps you can shape.</h2><p>Pins began as one change to Hestia. With Atlas, you can ask AI to adapt any of these apps to the way you work, or build one of your own.</p></div>
 <figure class="atlas-chart">
 <svg id="constellation" viewBox="0 0 600 560" aria-labelledby="graph-title graph-info"><title id="graph-title">Explore the Atlas constellation</title><desc id="graph-info">Atlas connects four groups of apps. Drag an app to feel its connections pull. Select a node to explore the app. Connections include future possibilities.</desc></svg>
 <figcaption>Drag a star to move its neighbours. Lines include possible future connections.</figcaption>
 </figure></section>
-<section id="hestia" class="demo"><div><p class="kicker">HESTIA &nbsp; / &nbsp; INTERACTIVE DEMO</p><h2>One decision<br>at a time.</h2><p>Three agents are working in parallel. Give one a direction and move straight to the next.</p></div><article class="console"><div class="bar"><span><img src="./icons/hestia.svg" alt=""> Hestia inbox</span><small>SIMULATION</small></div><div class="card" id="thread" aria-live="polite"></div></article></section>
 <section id="apps"><p class="kicker">THE ATLAS FAMILY</p><h2>A constellation of apps.</h2><p>Select an app to see its place in Atlas.</p><div class="map"><div id="nodes" aria-label="Atlas apps"></div><article id="detail" aria-live="polite"></article></div></section>
 <section id="updates"><div><p class="kicker">FOLLOW THE BUILD</p><h2>Watch Atlas take shape.</h2><p>I’m Florian. I’m building Atlas around my own daily work. Leave your email for updates as the project grows.</p></div><form><label for="email">Email address</label><div class="formrow"><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"><button class="gold">Get Atlas updates ↗</button></div><p id="notice" role="status"></p></form></section></main>
 <footer><span class="brand"><img src="./icons/atlas.svg" alt="">Project Atlas</span><a href="#top">Back to top ↑</a></footer></body></html>
